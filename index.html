@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الكوافح | AL-KAWAFH</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="toast" role="status"></div>
+<header class="top"><div class="brand">الكـوافـح <small>AL-KAWAFH</small></div><nav><button data-page="home">الرئيسية</button><button data-page="news">الأخبار</button><button data-page="files">الملفات</button><button data-page="images">الصور</button><button data-page="package">البكج</button><button data-page="tickets">التكتات</button><button data-page="info">المعلومات</button></nav><div class="userbar"><span id="who">زائر</span><button id="logout" class="ghost hidden">خروج</button></div></header>
+<main>
+<section id="login" class="auth view">
+ <div class="authbox"><div class="mark">K</div><p class="eyebrow">AL-KAWAFH COMMUNITY</p><h1>تسجيل الدخول</h1><p class="muted">أهلاً بك في بوابة الكوافح</p>
+ <form id="loginForm"><input name="username" placeholder="اسم المستخدم" required><input name="password" type="password" placeholder="كلمة المرور" required><button class="primary">دخول</button></form>
+ <div class="split"><span>مستخدم جديد؟</span><button id="showRegister" class="link">إنشاء حساب</button></div>
+ <form id="registerForm" class="hidden"><input name="username" placeholder="اسم المستخدم" required><input name="password" type="password" minlength="8" placeholder="كلمة المرور (8 أحرف على الأقل)" required><button class="primary">إنشاء الحساب</button></form>
+ </div>
+</section>
+<section id="portal" class="hidden">
+<div class="welcome"><div><span class="eyebrow">مساحة الكوافح</span><h1>مرحباً بك في موقع الكوافح</h1><p>مركزك للملفات والصور والأخبار والتواصل.</p></div><div class="welcomeIcon">K</div></div>
+<div class="cards">
+<button class="tile purple" data-page="news"><b>الأخبار</b><span>آخر الإعلانات والتحديثات</span></button>
+<button class="tile blue" data-page="files"><b>مركز الملفات</b><span>رفع وتنزيل الملفات</span></button>
+<button class="tile violet" data-page="images"><b>الصور</b><span>معرض الصور بدقة عالية</span></button>
+<button class="tile amber" data-page="package"><b>روم البكج</b><span>يتطلب رمز تفعيل خاص</span></button>
+<button class="tile pale" data-page="tickets"><b>التكتات</b><span>تواصل مع الإدارة</span></button>
+<button class="tile slate" data-page="info"><b>المعلومات</b><span>الرتب والصلاحيات وروابطنا</span></button>
+</div>
+</section>
+<section id="page" class="hidden">
+<div class="pagehead"><button id="back" class="ghost">← الرئيسية</button><div><span class="eyebrow">AL-KAWAFH</span><h2 id="pageTitle">الأخبار</h2></div></div>
+<div id="pageContent" class="panel"></div>
+</section>
+</main>
+<footer><a href="https://discord.gg/ZcjwKx6nY3" target="_blank" rel="noopener">دخول سيرفر الديسكورد</a><span>© الكوافح</span></footer>
+<script src="/app.js"></script>
+</body></html>
